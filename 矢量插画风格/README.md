@@ -1,6 +1,6 @@
 # 超漂亮的矢量插画风格
 
-帮我基于这个风格要求和内容生成 PPT：
+帮我基于这个风格要求和内容生成 插画：
 视觉风格与美术指导 (Visual Style & Art Direction)
 插画风格： 扁平化矢量插画（Flat Vector Illustration）。必须包含清晰、统一粗细的黑色轮廓线（Monoline/Stroke）。色彩填涂需简洁，仅使用少量阴影，严禁使用渐变色或3D渲染效果。
 构图形式： 横向全景式构图（Panoramic），占据版面顶部 1/3 的空间。
